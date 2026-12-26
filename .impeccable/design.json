@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-26T13:54:30Z",
+  "title": "Design System: Rhyila Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "espresso-ground": {
+        "role": "neutral",
+        "displayName": "Espresso Ground",
+        "canonical": "#19120e",
+        "tonalRamp": [
+          "#19120e",
+          "#2b2019",
+          "#423228",
+          "#5c483b",
+          "#7a6353",
+          "#9d8573",
+          "#c4b0a0",
+          "#ece2d8"
+        ]
+      },
+      "espresso-surface": {
+        "role": "neutral",
+        "displayName": "Espresso Surface",
+        "canonical": "#231a14",
+        "tonalRamp": [
+          "#1a130e",
+          "#231a14",
+          "#3b2d23",
+          "#564336",
+          "#755f4f",
+          "#98816f",
+          "#c1ad9c",
+          "#ebe0d6"
+        ]
+      },
+      "espresso-inset": {
+        "role": "neutral",
+        "displayName": "Espresso Inset",
+        "canonical": "#2a1f18",
+        "tonalRamp": [
+          "#1c140f",
+          "#2a1f18",
+          "#413126",
+          "#5c483a",
+          "#7b6454",
+          "#9e8674",
+          "#c5b2a1",
+          "#ede3d9"
+        ]
+      },
+      "espresso-hover": {
+        "role": "neutral",
+        "displayName": "Espresso Hover",
+        "canonical": "#35271e",
+        "tonalRamp": [
+          "#1e1610",
+          "#35271e",
+          "#4d3a2d",
+          "#685141",
+          "#866d5c",
+          "#a88f7d",
+          "#ccb9a8",
+          "#f0e6dc"
+        ]
+      },
+      "ivory-ink": {
+        "role": "neutral",
+        "displayName": "Ivory Ink",
+        "canonical": "#f7efe2",
+        "tonalRamp": [
+          "#26211a",
+          "#3f372c",
+          "#5d5243",
+          "#7e715e",
+          "#a2947f",
+          "#c7baa4",
+          "#e5d9c5",
+          "#f7efe2"
+        ]
+      },
+      "parchment-body": {
+        "role": "neutral",
+        "displayName": "Parchment Body",
+        "canonical": "#e1d3be",
+        "tonalRamp": [
+          "#252018",
+          "#3d3528",
+          "#5a4e3d",
+          "#7a6c56",
+          "#9d8d74",
+          "#c0b096",
+          "#e1d3be",
+          "#f4ece0"
+        ]
+      },
+      "sand-muted": {
+        "role": "neutral",
+        "displayName": "Sand Muted",
+        "canonical": "#cbb698",
+        "tonalRamp": [
+          "#241e16",
+          "#3c3224",
+          "#584a36",
+          "#78664d",
+          "#9a8466",
+          "#baa383",
+          "#cbb698",
+          "#efe6d8"
+        ]
+      },
+      "honey-gold": {
+        "role": "primary",
+        "displayName": "Honey Gold",
+        "canonical": "#ebc072",
+        "tonalRamp": [
+          "#2b200e",
+          "#4a3717",
+          "#6f5322",
+          "#977231",
+          "#c09343",
+          "#e2b35e",
+          "#ebc072",
+          "#faecd1"
+        ]
+      },
+      "honey-gold-hover": {
+        "role": "primary",
+        "displayName": "Honey Gold Hover",
+        "canonical": "#f6d594",
+        "tonalRamp": [
+          "#2c2210",
+          "#4d3c1c",
+          "#735a2b",
+          "#9b7a3d",
+          "#c49d54",
+          "#e4bd73",
+          "#f6d594",
+          "#fcf2dc"
+        ]
+      },
+      "amber-fill": {
+        "role": "primary",
+        "displayName": "Amber Fill",
+        "canonical": "#e4b461",
+        "tonalRamp": [
+          "#2a1e0c",
+          "#493514",
+          "#6e501f",
+          "#966f2c",
+          "#be8f3d",
+          "#e4b461",
+          "#f1cc89",
+          "#fae9cb"
+        ]
+      },
+      "amber-fill-hover": {
+        "role": "primary",
+        "displayName": "Amber Fill Hover",
+        "canonical": "#efc579",
+        "tonalRamp": [
+          "#2b200e",
+          "#4b3818",
+          "#705525",
+          "#987435",
+          "#c19649",
+          "#e2b667",
+          "#efc579",
+          "#fbefd5"
+        ]
+      },
+      "espresso-ink": {
+        "role": "neutral",
+        "displayName": "Espresso Ink",
+        "canonical": "#17100c",
+        "tonalRamp": [
+          "#17100c",
+          "#291e17",
+          "#403025",
+          "#5a4638",
+          "#786050",
+          "#9b8371",
+          "#c3ae9d",
+          "#ebe1d7"
+        ]
+      },
+      "focus-gold": {
+        "role": "primary",
+        "displayName": "Focus Gold",
+        "canonical": "#f7d996",
+        "tonalRamp": [
+          "#2d2310",
+          "#4e3d1c",
+          "#745b2c",
+          "#9c7c3e",
+          "#c59f55",
+          "#e6c175",
+          "#f7d996",
+          "#fdf3de"
+        ]
+      },
+      "gold-hairline": {
+        "role": "primary",
+        "displayName": "Gold Hairline",
+        "canonical": "rgba(235, 192, 114, 0.22)",
+        "tonalRamp": [
+          "#2b200e",
+          "#4a3717",
+          "#6f5322",
+          "#977231",
+          "#c09343",
+          "#e2b35e",
+          "#ebc072",
+          "#faecd1"
+        ]
+      },
+      "gold-arch": {
+        "role": "primary",
+        "displayName": "Gold Arch",
+        "canonical": "rgba(235, 192, 114, 0.44)",
+        "tonalRamp": [
+          "#2b200e",
+          "#4a3717",
+          "#6f5322",
+          "#977231",
+          "#c09343",
+          "#e2b35e",
+          "#ebc072",
+          "#faecd1"
+        ]
+      },
+      "amber-glow": {
+        "role": "primary",
+        "displayName": "Amber Glow",
+        "canonical": "rgba(168, 108, 52, 0.06)",
+        "tonalRamp": [
+          "#26190d",
+          "#452d16",
+          "#684421",
+          "#8c5c2d",
+          "#a86c34",
+          "#c78b52",
+          "#dfb184",
+          "#f5e2cf"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero h1 author name only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Major section headings (h2)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Discipline and folio headings (h3)."
+      },
+      "lead": {
+        "displayName": "Lead / Statement",
+        "purpose": "Short opening statements capped at 34ch–46ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Standard reading copy."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Navigation links, buttons, skip link, and back-to-top link."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Footer colophon."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Section numerals (01–04), eyebrows, inline markers, and definition terms."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "interactive-ease",
+        "value": "160ms ease",
+        "purpose": "Color, background-color, border-color, and -1px hover lift transitions on links and buttons; reduced to 0.01ms under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "portrait-stack",
+        "value": "48rem"
+      },
+      {
+        "name": "editorial-grid",
+        "value": "54rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Solid amber primary CTA guiding visitors from hero to selected work.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#work\">Explore my work <span aria-hidden=\"true\">&#8595;</span></a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; min-height: 44px; padding: 0.72rem 1.35rem; background-color: #e4b461; color: #17100c; border: 1px solid #e4b461; border-radius: 2px; font: 600 0.9375rem/1.25 system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif; letter-spacing: 0.01em; text-decoration: none; transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease, transform 160ms ease; } .ds-btn-primary:hover { background-color: #efc579; border-color: #efc579; color: #17100c; transform: translateY(-1px); } .ds-btn-primary:focus-visible { outline: 3px solid #f7d996; outline-offset: 3px; } .ds-btn-primary:active { transform: translateY(0); }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Framed dark espresso action used for the external GitHub profile link.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#contact\">Find me on GitHub <span aria-hidden=\"true\">&#8599;</span></a>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; min-height: 44px; padding: 0.72rem 1.35rem; background-color: #2a1f18; color: #f7efe2; border: 1px solid rgba(235, 192, 114, 0.44); border-radius: 2px; font: 600 0.9375rem/1.25 system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif; letter-spacing: 0.01em; text-decoration: none; transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease, transform 160ms ease; } .ds-btn-secondary:hover { background-color: #35271e; border-color: #f6d594; color: #f6d594; transform: translateY(-1px); } .ds-btn-secondary:focus-visible { outline: 3px solid #f7d996; outline-offset: 3px; } .ds-btn-secondary:active { transform: translateY(0); }"
+    },
+    {
+      "name": "Always-Visible Navigation",
+      "kind": "nav",
+      "refersTo": "site-nav",
+      "description": "Wrapping header navigation with serif brand and hairline hover underlines.",
+      "html": "<header class=\"ds-header\"><a class=\"ds-brand\" href=\"#home\">Rhyila</a><nav class=\"ds-nav\" aria-label=\"Main\"><a href=\"#about\">About</a><a href=\"#disciplines\">Disciplines</a><a href=\"#work\">Work</a><a href=\"#contact\">Contact</a></nav></header>",
+      "css": ".ds-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.35rem 1.5rem; padding: 1rem 0 0.9rem; background: #19120e; border-bottom: 1px solid rgba(235, 192, 114, 0.22); } .ds-brand { font: 400 1.35rem/1.2 \"Iowan Old Style\", \"Palatino Linotype\", Palatino, Georgia, serif; letter-spacing: 0.015em; color: #f7efe2; text-decoration: none; padding-block: 0.35rem; } .ds-brand:hover { color: #f6d594; } .ds-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1.15rem; } .ds-nav a { display: inline-block; padding-block: 0.5rem; font: 400 0.9375rem/1.2 system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif; letter-spacing: 0.02em; color: #e1d3be; text-decoration: none; border-bottom: 1px solid transparent; transition: color 160ms ease, border-color 160ms ease; } .ds-nav a:hover { color: #f6d594; border-bottom-color: rgba(235, 192, 114, 0.44); } .ds-nav a:focus-visible, .ds-brand:focus-visible { outline: 3px solid #f7d996; outline-offset: 3px; border-radius: 2px; }"
+    },
+    {
+      "name": "Folio Card",
+      "kind": "card",
+      "refersTo": "folio-card",
+      "description": "Elevated espresso case-study container crowned by a 2px gold arch rule.",
+      "html": "<article class=\"ds-folio\"><p class=\"ds-eyebrow\">Systems &amp; requirements &middot; Working example</p><h3 class=\"ds-folio-title\">This portfolio</h3><p class=\"ds-folio-copy\">Serve plain HTML and CSS directly from the repository root with zero build step.</p></article>",
+      "css": ".ds-folio { padding: 1.5rem 1.75rem; background-color: #231a14; border: 1px solid rgba(235, 192, 114, 0.22); border-top: 2px solid rgba(235, 192, 114, 0.44); border-radius: 2px; color: #e1d3be; font-family: system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif; } .ds-eyebrow { margin: 0 0 0.75rem; font: 500 0.75rem/1.4 system-ui, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; color: #cbb698; } .ds-folio-title { margin: 0 0 0.75rem; font: 400 1.45rem/1.25 \"Iowan Old Style\", Palatino, Georgia, serif; color: #f7efe2; } .ds-folio-copy { margin: 0; font-size: 1rem; line-height: 1.65; color: #e1d3be; }"
+    },
+    {
+      "name": "Writing Excerpt",
+      "kind": "custom",
+      "refersTo": "excerpt-block",
+      "description": "Inset serif pull-quote with 2px honey-gold left rule for inline fiction.",
+      "html": "<blockquote class=\"ds-excerpt\"><p>&ldquo;She set out two cups every morning. On Thursday, for the first time in six years, somebody complained about the tea.&rdquo;</p></blockquote>",
+      "css": ".ds-excerpt { margin: 0; padding: 1.25rem 1.4rem; background-color: #2a1f18; border-left: 2px solid #ebc072; border-radius: 0 2px 2px 0; } .ds-excerpt p { margin: 0; max-width: 48ch; font: 400 1.3rem/1.55 \"Iowan Old Style\", \"Palatino Linotype\", Palatino, Georgia, serif; color: #f7efe2; }"
+    },
+    {
+      "name": "Optional Scripted Welcome",
+      "kind": "custom",
+      "refersTo": "welcome-next",
+      "description": "Progressive-enhancement dialogue container with 3px accent rail and native button.",
+      "html": "<div class=\"ds-welcome\"><p class=\"ds-welcome-line\" role=\"status\">&ldquo;Welcome. What caught your eye first?&rdquo;</p><button class=\"ds-welcome-btn\" type=\"button\">Ask about the systems</button></div>",
+      "css": ".ds-welcome { max-width: 36rem; padding: 1.15rem 1.35rem; background-color: #231a14; border: 1px solid rgba(235, 192, 114, 0.22); border-left: 3px solid #ebc072; border-radius: 2px; display: flex; flex-direction: column; align-items: flex-start; gap: 0.9rem; } .ds-welcome-line { margin: 0; font: 400 1.0625rem/1.55 \"Iowan Old Style\", Palatino, Georgia, serif; color: #f7efe2; } .ds-welcome-btn { appearance: none; min-height: 44px; padding: 0.58rem 1.05rem; background-color: #2a1f18; color: #f7efe2; border: 1px solid rgba(235, 192, 114, 0.56); border-radius: 2px; font: 500 0.9375rem/1.3 system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif; cursor: pointer; transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease; } .ds-welcome-btn:hover { background-color: #35271e; border-color: #f6d594; color: #f6d594; } .ds-welcome-btn:focus-visible { outline: 3px solid #f7d996; outline-offset: 3px; } .ds-welcome-btn:active { background-color: #231a14; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Quiet Theatre Before Curtain Rise",
+    "overview": "The portfolio is composed like an intimate theatre hall moments before curtain rise: a deep espresso room washed by a restrained warm stage glow, ivory typography carrying quiet authority, and hairline honey-gold rules framing the reading column. Structural accents—the brand mark, numbered section rails, and ledger dividers—recede into tonal and line craft rather than competing with the writing.\n\nEvery visual choice prioritizes first-paint legibility with zero external dependencies. Classic system serifs anchor the voice and headings; system sans-serif carries explanatory prose, navigation, and uppercase micro-labels. Confirmed v1 anti-references: no empty portrait placeholders or mock silhouettes, no remote web fonts, no CSS frameworks, no blurred drop shadows, and no hidden mobile hamburger drawers.",
+    "keyCharacteristics": [
+      "Warm espresso tonal layering (#19120e -> #231a14 -> #2a1f18 -> #35271e) lit by subtle radial amber stage-light washes.",
+      "Crisp 2px architectural geometry paired with hairline honey-gold dividers and a softly lit full-length portrait.",
+      "Editorial pairing of system serifs (Iowan Old Style / Palatino / Georgia) for voice and system sans-serif for structure.",
+      "Flat, shadowless elevation where tonal steps, thin borders, and whitespace define hierarchy."
+    ],
+    "rules": [
+      {
+        "name": "The Stage-Light Restraint Rule",
+        "body": "Keep saturated amber fills limited to one primary CTA per viewport (.button-primary) and .skip-link; everywhere else, use honey gold only as ink, 1px–3px rules, or subtle ambient washes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Warm Neutral Ramp Rule",
+        "body": "Never introduce pure #000000 or #ffffff; stay on the warm espresso-to-ivory ramp for WCAG AA contrast without harsh glare.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Voice Split Rule",
+        "body": "Set statements, headings, principles, and fiction in serif; set explanations, metadata, labels, and navigation in sans so voice and structure separate cleanly.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-Stage Rule",
+        "body": "Never add blurred drop shadows to cards, buttons, or blocks; separate layers exclusively with espresso surface tones and 1px–3px gold rules.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep navigation visibly wrapped at all viewport widths without a JS-dependent hamburger menu.",
+      "Do preserve min-height: 44px and the 3px solid #f7d996 (outline-offset: 3px) :focus-visible ring on all interactive controls.",
+      "Do guard every motion and hover transform behind @media (prefers-reduced-motion: reduce).",
+      "Do respect [hidden] { display: none !important; } so the optional welcome never leaves an empty box when JS is off.",
+      "Do use system serif and sans font stacks exclusively for zero-network first paint."
+    ],
+    "donts": [
+      "Don't add box-shadow elevation, glassy blur, or neon gradients that break the flat warm-espresso theatre palette.",
+      "Don't introduce remote fonts, CSS frameworks, or external icon libraries that violate the zero-build static root boundary.",
+      "Don't exceed 64ch line measures on body prose or break single-column readability below 54rem (including 200% zoom and 320px viewports).",
+      "Don't use pure #000000 backgrounds or #ffffff text in place of #19120e and #f7efe2."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "b380b0985566eb5573a9fb0f1a6f4c5c4e021605b676491ae212129a5e4f6356"
+  }
+}

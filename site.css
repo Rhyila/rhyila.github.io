@@ -74,6 +74,10 @@ main,
   transition: none;
 }
 
+.skip-link:hover {
+  color: var(--accent-ink);
+}
+
 .skip-link:focus {
   left: 0.75rem;
 }
@@ -497,7 +501,7 @@ h3 {
 .hero__stage {min-width:0}
 .hero .eyebrow {color:var(--accent);font-size:clamp(.65rem,1vw,.8rem)}
 h1 {font-size:clamp(5rem,10vw,9rem);letter-spacing:-.055em;margin:0 0 1.25rem -.04em}
-.hero__lead {max-width:27ch;font-size:clamp(1.35rem,2.2vw,2rem);line-height:1.28;text-wrap:balance}
+.hero__lead {max-width:27ch;font-size:clamp(1.35rem,2.2vw,2rem);line-height:1.32;text-wrap:balance}
 .hero__actions {margin-top:1.6rem}
 .button-primary {gap:1.2rem}
 .welcome {margin-top:2.5rem;padding-top:1.35rem;border-top:1px solid var(--line-soft);max-width:28rem;min-height:9rem}

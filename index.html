@@ -7,33 +7,150 @@
   <meta name="description" content="Rhyila’s portfolio in systems architecture, requirements engineering and creative writing.">
   <link rel="stylesheet" href="site.css">
 </head>
-<body id="home">
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <nav aria-label="Main">
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="site-brand" href="#home">Rhyila</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#disciplines">Disciplines</a>
       <a href="#work">Work</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
+
   <main id="main">
-    <h1>Rhyila</h1>
-    <p id="about">I design systems, untangle requirements and write fiction.</p>
-    <a href="#work">Explore my work ↓</a>
-    <div data-welcome hidden>
-      <p data-line role="status"></p>
-      <button type="button" data-next></button>
-    </div>
-    <section id="work">
-      <h2>Selected work</h2>
-      <h3>This portfolio</h3>
-      <p>I wanted readers to reach every piece of work even if a script failed to load. So the words and links live in the HTML. Try turning off JavaScript and following the links.</p>
-      <a href="https://github.com/Rhyila/rhyila.github.io">View the source on GitHub</a>
+    <section id="home" class="hero" aria-labelledby="home-title">
+      <svg class="proscenium-crown" viewBox="0 0 800 112" preserveAspectRatio="xMidYMin meet" aria-hidden="true" focusable="false">
+        <path d="M 1 112 Q 400 -10 799 112" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity="0.72" />
+        <path d="M 24 112 Q 400 12 776 112" fill="none" stroke="currentColor" stroke-width="0.75" stroke-opacity="0.38" />
+        <line x1="1" y1="98" x2="1" y2="112" stroke="currentColor" stroke-width="1" stroke-opacity="0.55" />
+        <line x1="799" y1="98" x2="799" y2="112" stroke="currentColor" stroke-width="1" stroke-opacity="0.55" />
+        <line x1="320" y1="10" x2="368" y2="10" stroke="currentColor" stroke-width="0.75" stroke-opacity="0.28" />
+        <line x1="432" y1="10" x2="480" y2="10" stroke="currentColor" stroke-width="0.75" stroke-opacity="0.28" />
+        <polygon points="400,6 406,14 400,22 394,14" fill="currentColor" fill-opacity="0.78" />
+        <circle cx="400" cy="34" r="1.5" fill="currentColor" fill-opacity="0.5" />
+      </svg>
+
+      <div class="hero__stage">
+        <p class="eyebrow">Systems · Requirements · Fiction</p>
+        <h1 id="home-title">Rhyila</h1>
+        <p class="hero__lead">I design systems, untangle requirements and write fiction.</p>
+        <div class="hero__actions">
+          <a class="button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+
+      <div class="welcome" data-welcome hidden>
+        <p class="welcome__line" data-line role="status"></p>
+        <button class="welcome__next" type="button" data-next></button>
+      </div>
+    </section>
+
+    <section id="about" class="section section--about" aria-labelledby="about-title">
+      <div class="section__rail">
+        <p class="section__num" aria-hidden="true">01</p>
+        <h2 id="about-title">About</h2>
+      </div>
+      <div class="section__body">
+        <p class="about__statement">I like asking what happens when a rule meets a person. Sometimes the answer belongs in a specification. Sometimes it belongs in a story.</p>
+        <p class="prose">Whether I am drawing a failure boundary, writing a test a visitor can try, or trimming a scene down to two sentences, I want the structure to hold quietly without getting in the reader’s way.</p>
+      </div>
+    </section>
+
+    <section id="disciplines" class="section section--disciplines" aria-labelledby="disciplines-title">
+      <div class="section__head">
+        <p class="section__num" aria-hidden="true">02</p>
+        <h2 id="disciplines-title">Disciplines</h2>
+      </div>
+      <ol class="discipline-list">
+        <li class="discipline-list__item">
+          <div class="discipline-list__title">
+            <span class="discipline-list__index" aria-hidden="true">i</span>
+            <h3>Systems architecture</h3>
+          </div>
+          <div class="discipline-list__body">
+            <p class="discipline-list__principle">Draw the boundary where one part can fail safely.</p>
+            <p class="discipline-list__example"><span class="label">In practice</span> On this page, the optional welcome script is isolated behind a hidden HTML hook. If the script never downloads or scripting is turned off, the document still renders cleanly with no broken controls.</p>
+          </div>
+        </li>
+        <li class="discipline-list__item">
+          <div class="discipline-list__title">
+            <span class="discipline-list__index" aria-hidden="true">ii</span>
+            <h3>Requirements engineering</h3>
+          </div>
+          <div class="discipline-list__body">
+            <p class="discipline-list__principle">Turn “make it welcoming” into a test a visitor can try.</p>
+            <p class="discipline-list__example"><span class="label">In practice</span> Instead of promising an interactive greeting, the welcome contract specifies three exact lines, keyboard focus that stays on the button, one polite status update per press, and a clean reset on reload.</p>
+          </div>
+        </li>
+        <li class="discipline-list__item">
+          <div class="discipline-list__title">
+            <span class="discipline-list__index" aria-hidden="true">iii</span>
+            <h3>Creative writing</h3>
+          </div>
+          <div class="discipline-list__body">
+            <p class="discipline-list__principle">Let a speaker reveal herself through what she notices.</p>
+            <p class="discipline-list__example"><span class="label">In practice</span> In “The second cup” below, two sentences establish six years of quiet habit and the exact morning a silence breaks—without explaining who left or who stayed.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="work" class="section section--work" aria-labelledby="work-title">
+      <div class="section__head">
+        <p class="section__num" aria-hidden="true">03</p>
+        <h2 id="work-title">Selected work</h2>
+      </div>
+      <div class="folio-stack">
+        <article class="folio folio--system" aria-labelledby="work-portfolio-title">
+          <p class="eyebrow">Systems &amp; requirements · Working example</p>
+          <h3 id="work-portfolio-title">This portfolio</h3>
+          <dl class="decision-list">
+            <div class="decision-list__row">
+              <dt>Constraint</dt>
+              <dd>A visitor arriving on a slow phone—or with JavaScript turned off—still needs the complete portfolio, readable type, and working links on the first paint, without frameworks, build steps, or remote fonts.</dd>
+            </div>
+            <div class="decision-list__row">
+              <dt>Decision</dt>
+              <dd>Serve plain HTML and CSS directly from the repository root. Keep every section, writing sample, and public link in the static document, and place the optional three-line welcome inside a hidden hook that appears only if a deferred script binds cleanly.</dd>
+            </div>
+            <div class="decision-list__row">
+              <dt>Try it yourself</dt>
+              <dd>Switch off JavaScript in your browser (or block scripts in DevTools), reload this page, and follow every section anchor and GitHub link. All five sections stay readable and no empty box or inert button is left behind.</dd>
+            </div>
+          </dl>
+          <p class="folio__footer">
+            <a class="folio__link" href="https://github.com/Rhyila/rhyila.github.io">View the source on GitHub <span aria-hidden="true">↗</span></a>
+          </p>
+        </article>
+
+        <article class="folio folio--writing" aria-labelledby="work-writing-title">
+          <p class="eyebrow">Creative writing · Inline sample</p>
+          <h3 id="work-writing-title">The second cup</h3>
+          <blockquote class="excerpt">
+            <p>“She set out two cups every morning. On Thursday, for the first time in six years, somebody complained about the tea.”</p>
+          </blockquote>
+          <p class="prose">Twenty-two words, kept inline with no external link needed: a daily habit (two cups), a span of time (six years), and one ordinary complaint imply a larger history of absence and sudden return without spelling out a single name.</p>
+        </article>
+      </div>
     </section>
   </main>
-  <footer id="contact">
-    <h2>Contact</h2>
-    <a href="https://github.com/pongtaewin">Find me on GitHub</a>
-    <a href="#home">Back to top ↑</a>
+
+  <footer id="contact" class="site-footer" aria-labelledby="contact-title">
+    <div class="section__rail">
+      <p class="section__num" aria-hidden="true">04</p>
+      <h2 id="contact-title">Contact</h2>
+    </div>
+    <div class="footer__body">
+      <p class="prose">Public repositories, source code, and updates live on GitHub.</p>
+      <div class="footer__actions">
+        <a class="button-secondary" href="https://github.com/pongtaewin">Find me on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="back-to-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+      <p class="colophon">Rhyila · Plain HTML and CSS, served from main.</p>
+    </div>
   </footer>
 </body>
 </html>

@@ -6,12 +6,14 @@
   <title>Rhyila — Systems, requirements and fiction</title>
   <meta name="description" content="Rhyila’s portfolio in systems architecture, requirements engineering and creative writing.">
   <link rel="stylesheet" href="site.css">
+  <script defer src="welcome.js"></script>
+  <script defer src="portrait.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <a class="site-brand" href="#home">Rhyila</a>
+    <a class="site-brand" aria-label="Rhyila home" href="#home"><svg width="31" height="26" viewBox="0 0 36 30" aria-hidden="true" fill="#ebc072"><path d="M1 9Q16 15 34 1Q21 20 1 9M5 15Q20 19 33 9Q22 24 5 15"/><path d="M23 20Q23 24 27 25Q23 26 23 30Q22 26 18 25Q22 24 23 20"/></svg><span>Rhyila</span></a>
     <nav class="site-nav" aria-label="Main">
       <a href="#about">About</a>
       <a href="#disciplines">Disciplines</a>
@@ -20,18 +22,16 @@
     </nav>
   </header>
 
+  <div class="room">
+    <div class="host"><figure class="portrait">
+        <img width="1024" height="1536" fetchpriority="high" src="rhyila.webp" alt="Rhyila in a chocolate maid dress with a scalloped ivory apron and golden streaks through her brown hair.">
+        <button type="button" hidden title="Zoom in on Rhyila" aria-label="Zoom in on Rhyila">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21 M6 10H14"/><path class="plus" d="M10 6V14"/></svg>
+        </button>
+      </figure></div>
+    <div class="reading">
   <main id="main">
     <section id="home" class="hero" aria-labelledby="home-title">
-      <svg class="proscenium-crown" viewBox="0 0 800 112" preserveAspectRatio="xMidYMin meet" aria-hidden="true" focusable="false">
-        <path d="M 1 112 Q 400 -10 799 112" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity="0.72" />
-        <path d="M 24 112 Q 400 12 776 112" fill="none" stroke="currentColor" stroke-width="0.75" stroke-opacity="0.38" />
-        <line x1="1" y1="98" x2="1" y2="112" stroke="currentColor" stroke-width="1" stroke-opacity="0.55" />
-        <line x1="799" y1="98" x2="799" y2="112" stroke="currentColor" stroke-width="1" stroke-opacity="0.55" />
-        <line x1="320" y1="10" x2="368" y2="10" stroke="currentColor" stroke-width="0.75" stroke-opacity="0.28" />
-        <line x1="432" y1="10" x2="480" y2="10" stroke="currentColor" stroke-width="0.75" stroke-opacity="0.28" />
-        <polygon points="400,6 406,14 400,22 394,14" fill="currentColor" fill-opacity="0.78" />
-        <circle cx="400" cy="34" r="1.5" fill="currentColor" fill-opacity="0.5" />
-      </svg>
 
       <div class="hero__stage">
         <p class="eyebrow">Systems · Requirements · Fiction</p>
@@ -40,11 +40,10 @@
         <div class="hero__actions">
           <a class="button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
         </div>
-      </div>
-
-      <div class="welcome" data-welcome hidden>
+        <div class="welcome" data-welcome hidden>
         <p class="welcome__line" data-line role="status"></p>
         <button class="welcome__next" type="button" data-next></button>
+      </div>
       </div>
     </section>
 
@@ -132,7 +131,7 @@
           <blockquote class="excerpt">
             <p>“She set out two cups every morning. On Thursday, for the first time in six years, somebody complained about the tea.”</p>
           </blockquote>
-          <p class="prose">Twenty-two words, kept inline with no external link needed: a daily habit (two cups), a span of time (six years), and one ordinary complaint imply a larger history of absence and sudden return without spelling out a single name.</p>
+          <p class="prose">Who came back on Thursday? The complaint tells us someone did. The second cup tells us she kept hoping.</p>
         </article>
       </div>
     </section>
@@ -152,5 +151,7 @@
       <p class="colophon">Rhyila · Plain HTML and CSS, served from main.</p>
     </div>
   </footer>
+    </div>
+  </div>
 </body>
 </html>

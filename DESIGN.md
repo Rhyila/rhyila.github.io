@@ -118,13 +118,13 @@ components:
 
 **Creative North Star: "Quiet Theatre Before Curtain Rise"**
 
-The portfolio is composed like an intimate theatre hall moments before curtain rise: a deep espresso room washed by a restrained warm stage glow, ivory typography carrying quiet authority, and hairline honey-gold rules framing the reading column. Structural accents—the proscenium crown, architectural side pilasters, numbered section rails, and ledger dividers—recede into tonal and line craft rather than competing with the writing.
+The portfolio is composed like an intimate theatre hall moments before curtain rise: a deep espresso room washed by a restrained warm stage glow, ivory typography carrying quiet authority, and hairline honey-gold rules framing the reading column. Structural accents—the brand mark, numbered section rails, and ledger dividers—recede into tonal and line craft rather than competing with the writing.
 
 Every visual choice prioritizes first-paint legibility with zero external dependencies. Classic system serifs anchor the voice and headings; system sans-serif carries explanatory prose, navigation, and uppercase micro-labels. Confirmed v1 anti-references: no empty portrait placeholders or mock silhouettes, no remote web fonts, no CSS frameworks, no blurred drop shadows, and no hidden mobile hamburger drawers.
 
 **Key Characteristics:**
 - Warm espresso tonal layering (`#19120e` -> `#231a14` -> `#2a1f18` -> `#35271e`) lit by subtle radial amber stage-light washes.
-- Crisp 2px architectural geometry paired with hairline honey-gold dividers and a decorative SVG proscenium arch crown.
+- Crisp 2px architectural geometry paired with hairline honey-gold dividers and a softly lit full-length portrait.
 - Editorial pairing of system serifs (`Iowan Old Style` / `Palatino` / `Georgia`) for voice and system sans-serif for structure.
 - Flat, shadowless elevation where tonal steps, thin borders, and whitespace define hierarchy.
 
@@ -133,7 +133,7 @@ Every visual choice prioritizes first-paint legibility with zero external depend
 A single warm honey-gold accent lights a four-step espresso dark ground and three-step warm ivory ink ramp.
 
 ### Primary
-- **Honey Gold** (`#ebc072`): Inline links, section numbers, Roman numeral indices, `<dt>` labels, proscenium crown stroke, and left accent rails.
+- **Honey Gold** (`#ebc072`): Inline links, section numbers, Roman numeral indices, `<dt>` labels, brand mark, and left accent rails.
 - **Honey Gold Hover** (`#f6d594`): Hover color for links, nav items, secondary buttons, and welcome controls.
 - **Amber Fill** (`#e4b461`): Solid fill for the primary hero CTA and keyboard skip link.
 - **Amber Fill Hover** (`#efc579`): Hover fill for the primary button.
@@ -178,10 +178,13 @@ A single warm honey-gold accent lights a four-step espresso dark ground and thre
 
 ## Layout
 
-- **Container:** Centered `min(100%, 60rem)` column with `clamp(1rem, 4vw, 2.75rem)` horizontal padding.
-- **Measure:** `64ch` max on prose and decision copy, `48ch` on excerpts, `34ch` on hero lead.
-- **Rhythm & anchors:** Sections separate with `1px solid var(--line-soft)` and `clamp(2.75rem, 6vw, 4.5rem)` block padding; `#home` uses `scroll-margin-top: 6rem`, inner anchors `1.5rem`.
-- **Breakpoints:** `48rem` (768px) adds fading vertical gold side pilasters on `.hero__stage`; `54rem` (864px, above 200% desktop zoom) enables two-column editorial grids (`12.5rem`, `15.5rem`, and `9.5rem` left rails).
+The page opens with the hostess in her own light. Follow her gaze to her name, read one sentence and choose whether to explore her work or hear her speak. The section below changes to a quieter reading rhythm. Keep the name and example titles legible as text.
+
+Use the existing espresso ground #19120e, ivory heading #f7efe2, warm body #e1d3be and honey accent #ebc072. Keep gold strongest on the portrait and primary link. The small mark beside the name echoes the two curves of her fringe. Use the local old-style serif stack for the name, section heads and voice. Use the system sans for controls and explanation. Keep lines within about 67 characters.
+
+One persistent stage spans all five destinations. Keep the hostess fixed left as the right column scrolls. On portrait phones reserve a shallow upper stage above the scrolling copy. Let the navigation underline track the reader’s position. Preserve the room around her shoes. Use thin rules to separate the welcome and reading sections. Keep the navigation visible and the focus ring easy to see. The approved art supplies the texture. No second ornamental arch over the portrait.
+
+The room is at most 80rem wide. The left column takes 46% on desktop. Stack the portrait above the text on portrait screens up to 48rem wide and all screens up to 36rem. Reserve space for the fixed navigation and portrait when following anchors.
 
 ## Elevation & Depth
 
@@ -194,7 +197,7 @@ A single warm honey-gold accent lights a four-step espresso dark ground and thre
 
 - **Radius:** Tight `2px` across buttons, focus rings, skip link, folios, and welcome card; `0 2px 2px 0` on inset writing excerpts.
 - **Borders:** `1px solid var(--line-soft)` framing, `2px solid var(--line-arch)` folio crowns, `2px`–`3px solid var(--accent)` left callout bars.
-- **Motif:** `.proscenium-crown` SVG (`viewBox="0 0 800 112"`, `aria-hidden="true"`) provides the sole curved arch and central diamond keystone.
+- **Motif:** Two curves beside the name echo the fringe in the portrait.
 
 ## Components
 
@@ -216,8 +219,9 @@ Inset pull-quote (`.excerpt`): `0 2px 2px 0` radius, `padding: 1.25rem 1.4rem`, 
 ### Optional Scripted Welcome
 Progressive-enhancement box (`.welcome`, `.welcome__next`): hidden via `[hidden]` until `welcome.js` binds; `max-width: 36rem`, `2px` radius, Espresso Surface, `3px solid var(--accent)` left border, Ivory serif status line, and `44px`-tall dark native button (`rgba(235, 192, 114, 0.56)` border) preserving keyboard focus.
 
-### Proscenium Crown
-Decorative hairline SVG (`.proscenium-crown`): `viewBox="0 0 800 112"`, double quadratic arch curves, diamond keystone, and tick marks in `currentColor` (`#ebc072`), always `aria-hidden="true"`, `focusable="false"`, `pointer-events: none`.
+### Portrait
+
+Use only the approved rhyila.webp. Reveal zoom after the image loads. Escape restores the full figure.
 
 ## Do's and Don'ts
 
@@ -231,5 +235,5 @@ Decorative hairline SVG (`.proscenium-crown`): `viewBox="0 0 800 112"`, double q
 ### Don't:
 - **Don't** add `box-shadow` elevation, glassy blur, or neon gradients that break the flat warm-espresso theatre palette.
 - **Don't** introduce remote fonts, CSS frameworks, or external icon libraries that violate the zero-build static root boundary.
-- **Don't** exceed `64ch` line measures on body prose or break single-column readability below `54rem` (including 200% zoom and 320px viewports).
+- **Don't** exceed `64ch` line measures on body prose or break single-column readability on narrow portrait screens (including 200% zoom and 320px viewports).
 - **Don't** use pure `#000000` backgrounds or `#ffffff` text in place of `#19120e` and `#f7efe2`.

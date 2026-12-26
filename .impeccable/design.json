@@ -289,7 +289,7 @@
     ],
     "breakpoints": [
       {
-        "name": "pilasters",
+        "name": "portrait-stack",
         "value": "48rem"
       },
       {
@@ -346,22 +346,14 @@
       "description": "Progressive-enhancement dialogue container with 3px accent rail and native button.",
       "html": "<div class=\"ds-welcome\"><p class=\"ds-welcome-line\" role=\"status\">&ldquo;Welcome. What caught your eye first?&rdquo;</p><button class=\"ds-welcome-btn\" type=\"button\">Ask about the systems</button></div>",
       "css": ".ds-welcome { max-width: 36rem; padding: 1.15rem 1.35rem; background-color: #231a14; border: 1px solid rgba(235, 192, 114, 0.22); border-left: 3px solid #ebc072; border-radius: 2px; display: flex; flex-direction: column; align-items: flex-start; gap: 0.9rem; } .ds-welcome-line { margin: 0; font: 400 1.0625rem/1.55 \"Iowan Old Style\", Palatino, Georgia, serif; color: #f7efe2; } .ds-welcome-btn { appearance: none; min-height: 44px; padding: 0.58rem 1.05rem; background-color: #2a1f18; color: #f7efe2; border: 1px solid rgba(235, 192, 114, 0.56); border-radius: 2px; font: 500 0.9375rem/1.3 system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif; cursor: pointer; transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease; } .ds-welcome-btn:hover { background-color: #35271e; border-color: #f6d594; color: #f6d594; } .ds-welcome-btn:focus-visible { outline: 3px solid #f7d996; outline-offset: 3px; } .ds-welcome-btn:active { background-color: #231a14; }"
-    },
-    {
-      "name": "Proscenium Crown",
-      "kind": "custom",
-      "refersTo": "proscenium-crown",
-      "description": "Signature decorative hairline SVG arch framing the hero stage.",
-      "html": "<div class=\"ds-crown-wrap\"><svg class=\"ds-crown\" viewBox=\"0 0 800 112\" preserveAspectRatio=\"xMidYMin meet\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M 1 112 Q 400 -10 799 112\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.72\" /><path d=\"M 24 112 Q 400 12 776 112\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"0.75\" stroke-opacity=\"0.38\" /><line x1=\"1\" y1=\"98\" x2=\"1\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.55\" /><line x1=\"799\" y1=\"98\" x2=\"799\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.55\" /><line x1=\"320\" y1=\"10\" x2=\"368\" y2=\"10\" stroke=\"currentColor\" stroke-width=\"0.75\" stroke-opacity=\"0.28\" /><line x1=\"432\" y1=\"10\" x2=\"480\" y2=\"10\" stroke=\"currentColor\" stroke-width=\"0.75\" stroke-opacity=\"0.28\" /><polygon points=\"400,6 406,14 400,22 394,14\" fill=\"currentColor\" fill-opacity=\"0.78\" /><circle cx=\"400\" cy=\"34\" r=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.5\" /></svg></div>",
-      "css": ".ds-crown-wrap { background: #19120e; padding: 1rem; } .ds-crown { display: block; width: 100%; height: auto; color: #ebc072; pointer-events: none; }"
     }
   ],
   "narrative": {
     "northStar": "Quiet Theatre Before Curtain Rise",
-    "overview": "The portfolio is composed like an intimate theatre hall moments before curtain rise: a deep espresso room washed by a restrained warm stage glow, ivory typography carrying quiet authority, and hairline honey-gold rules framing the reading column. Structural accents—the proscenium crown, architectural side pilasters, numbered section rails, and ledger dividers—recede into tonal and line craft rather than competing with the writing.\n\nEvery visual choice prioritizes first-paint legibility with zero external dependencies. Classic system serifs anchor the voice and headings; system sans-serif carries explanatory prose, navigation, and uppercase micro-labels. Confirmed v1 anti-references: no empty portrait placeholders or mock silhouettes, no remote web fonts, no CSS frameworks, no blurred drop shadows, and no hidden mobile hamburger drawers.",
+    "overview": "The portfolio is composed like an intimate theatre hall moments before curtain rise: a deep espresso room washed by a restrained warm stage glow, ivory typography carrying quiet authority, and hairline honey-gold rules framing the reading column. Structural accents—the brand mark, numbered section rails, and ledger dividers—recede into tonal and line craft rather than competing with the writing.\n\nEvery visual choice prioritizes first-paint legibility with zero external dependencies. Classic system serifs anchor the voice and headings; system sans-serif carries explanatory prose, navigation, and uppercase micro-labels. Confirmed v1 anti-references: no empty portrait placeholders or mock silhouettes, no remote web fonts, no CSS frameworks, no blurred drop shadows, and no hidden mobile hamburger drawers.",
     "keyCharacteristics": [
       "Warm espresso tonal layering (#19120e -> #231a14 -> #2a1f18 -> #35271e) lit by subtle radial amber stage-light washes.",
-      "Crisp 2px architectural geometry paired with hairline honey-gold dividers and a decorative SVG proscenium arch crown.",
+      "Crisp 2px architectural geometry paired with hairline honey-gold dividers and a softly lit full-length portrait.",
       "Editorial pairing of system serifs (Iowan Old Style / Palatino / Georgia) for voice and system sans-serif for structure.",
       "Flat, shadowless elevation where tonal steps, thin borders, and whitespace define hierarchy."
     ],

@@ -15,6 +15,10 @@ web
 
 Deliver Rhyila's personal portfolio and creative home as a single English page at `https://rhyila.github.io/`. Success means a first-time visitor can read her identity, three disciplines (systems architecture, requirements engineering, creative writing), concrete work examples, and public GitHub link on the first paint—with optional scripted voice layered on without ever breaking the static document.
 
+## Persistent host
+
+People arriving from GitHub should be able to name the three disciplines, inspect an example and find the author’s public profile. Rhyila Bio is the host and professional pen name. She remains visible as the reader scrolls from the introduction through contact. Her first-person welcome is optional. Reading, deep links and contact work without scripting. The first page is English. Its writing sample stays inline. Never imply that the author is online or that the greeting takes free text.
+
 ## Positioning
 
 A progressive-enhancement-first static portfolio where the page itself acts as a verifiable systems and requirements artifact: visitors can disable JavaScript and test the failure boundary directly, paired inline with original micro-fiction ("The second cup") rather than generic portfolio filler.
@@ -31,7 +35,7 @@ A progressive-enhancement-first static portfolio where the page itself acts as a
 - **Stable section anchors:** Preserve the five anchor destinations in document order: `#home`, `#about`, `#disciplines`, `#work`, and `#contact`.
 - **Optional welcome contract:** Root HTML includes an initially hidden `[data-welcome]` container with `[data-line][role="status"]` and a native `<button type="button" data-next>`. An optional deferred `welcome.js` reveals it only after binding cleanly, cycles three scripted lines on click/Enter/Space without moving focus or auto-advancing, and leaves no inert control when absent or when JS is disabled.
 - **Public-tree safety:** Never commit credentials, unpublished artwork, private project names or links, personal contact details from account settings, or session transcripts.
-- **Out of scope for v1 (open / future evolution):** Character design/animation (persistent character-host integration is currently proposed separately in PR #6), scroll choreography, custom domain, Thai translation, chatbot input, authentication, CMS, and contact forms.
+- **Out of scope for v1 (open / future evolution):** Character design/animation, scroll choreography, custom domain, Thai translation, chatbot input, authentication, CMS, and contact forms.
 
 ## Brand Commitments
 
